@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Satisfaction Predictor</title>
+
+    <link rel="stylesheet" href="/frontend/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>Employee Satisfaction Predictor</h1>
+
+        <p class="subtitle">
+            Predict employee satisfaction using a Decision Tree model.
+        </p>
+
+
+        <form id="predictionForm">
+
+
+            <!-- Last Evaluation -->
+            <div class="form-group">
+
+                <label for="evaluation">
+                    Last Evaluation
+                </label>
+
+                <input
+                    type="number"
+                    id="evaluation"
+                    min="0"
+                    max="1"
+                    step="0.01"
+                    placeholder="e.g. 0.80"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Number of Projects -->
+            <div class="form-group">
+
+                <label for="projects">
+                    Number of Projects
+                </label>
+
+                <input
+                    type="number"
+                    id="projects"
+                    min="1"
+                    max="20"
+                    step="1"
+                    placeholder="e.g. 5"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Average Monthly Hours -->
+            <div class="form-group">
+
+                <label for="monthlyHours">
+                    Average Monthly Hours
+                </label>
+
+                <input
+                    type="number"
+                    id="monthlyHours"
+                    min="1"
+                    max="500"
+                    step="1"
+                    placeholder="e.g. 220"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Time Spent at Company -->
+            <div class="form-group">
+
+                <label for="companyTime">
+                    Time Spent at Company (Years)
+                </label>
+
+                <input
+                    type="number"
+                    id="companyTime"
+                    min="1"
+                    max="20"
+                    step="1"
+                    placeholder="e.g. 4"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Work Accident -->
+            <div class="form-group">
+
+                <label for="workAccident">
+                    Work Accident
+                </label>
+
+                <select id="workAccident" required>
+
+                    <option value="">
+                        Select option
+                    </option>
+
+                    <option value="0">
+                        No
+                    </option>
+
+                    <option value="1">
+                        Yes
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Promotion -->
+            <div class="form-group">
+
+                <label for="promotion">
+                    Promotion in Last 5 Years
+                </label>
+
+                <select id="promotion" required>
+
+                    <option value="">
+                        Select option
+                    </option>
+
+                    <option value="0">
+                        No
+                    </option>
+
+                    <option value="1">
+                        Yes
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Department -->
+            <div class="form-group">
+
+                <label for="department">
+                    Department
+                </label>
+
+                <select id="department" required>
+
+                    <option value="">
+                        Select Department
+                    </option>
+
+                    <option value="sales">
+                        Sales
+                    </option>
+
+                    <option value="technical">
+                        Technical
+                    </option>
+
+                    <option value="support">
+                        Support
+                    </option>
+
+                    <option value="IT">
+                        IT
+                    </option>
+
+                    <option value="product_mng">
+                        Product Management
+                    </option>
+
+                    <option value="marketing">
+                        Marketing
+                    </option>
+
+                    <option value="RandD">
+                        R&D
+                    </option>
+
+                    <option value="accounting">
+                        Accounting
+                    </option>
+
+                    <option value="hr">
+                        HR
+                    </option>
+
+                    <option value="management">
+                        Management
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Salary -->
+            <div class="form-group">
+
+                <label for="salary">
+                    Salary Level
+                </label>
+
+                <select id="salary" required>
+
+                    <option value="">
+                        Select Salary
+                    </option>
+
+                    <option value="low">
+                        Low
+                    </option>
+
+                    <option value="medium">
+                        Medium
+                    </option>
+
+                    <option value="high">
+                        High
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button type="submit" id="predictButton">
+                Predict Satisfaction
+            </button>
+
+        </form>
+
+
+        <!-- Result -->
+
+        <div id="result" class="result hidden">
+
+            <p>Predicted Satisfaction Level</p>
+
+            <h2 id="prediction">--</h2>
+
+        </div>
+
+
+        <!-- Error -->
+
+        <div id="error" class="error hidden">
+            Something went wrong. Please try again.
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="/frontend/script.js"></script>
+
+</body>
+
+</html>
+
