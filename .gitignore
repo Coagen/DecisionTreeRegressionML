@@ -1,4 +1,3 @@
-```gitignore
 # ================================
 # VS Code
 # ================================
@@ -6,6 +5,12 @@
 .vscode/
 *.code-workspace
 
+# ================================
+# PyCharm
+# ================================
+
+.idea/
+*.iml
 
 # ================================
 # Python
@@ -16,7 +21,6 @@ __pycache__/
 *.pyo
 *.pyd
 
-
 # ================================
 # Virtual Environment
 # ================================
@@ -26,7 +30,6 @@ env/
 .venv/
 myenv/
 
-
 # ================================
 # Environment Variables
 # ================================
@@ -34,7 +37,6 @@ myenv/
 .env
 .env.*
 !.env.example
-
 
 # ================================
 # Python Testing
@@ -44,13 +46,11 @@ myenv/
 .coverage
 htmlcov/
 
-
 # ================================
 # Jupyter
 # ================================
 
 .ipynb_checkpoints/
-
 
 # ================================
 # OS Files
@@ -60,13 +60,11 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-
 # ================================
 # Logs
 # ================================
 
 *.log
-
 
 # ================================
 # Temporary Files
@@ -75,27 +73,10 @@ desktop.ini
 *.tmp
 *.temp
 
-
 # ================================
-# PyCharm
-# ================================
-
-.idea/
-*.iml
-
-
-# ================================
-# ML Model
+# Build Files
 # ================================
 
-# Keep your trained model in GitHub
-# Do NOT add *.pkl here
-
-
-# ================================
-# Dataset
-# ================================
-
-# Keep your dataset for this project
-# Do NOT add *.csv here unless the file is very large
-```
+build/
+dist/
+*.egg-info/
