@@ -1,6 +1,6 @@
-# 💰 Salary Prediction using Simple Linear Regression
+# 👨‍💼 Employee Satisfaction Prediction using Decision Tree Regression
 
-This project predicts an employee's salary based on years of experience using a Simple Linear Regression model built with Scikit-learn.
+This project predicts employee satisfaction based on workplace-related attributes using a Decision Tree Regression model.
 
 # Deployment Link
 
@@ -8,53 +8,51 @@ https://decisiontreeregressionml-jqswklxdvwttqv4zahx2x3.streamlit.app/
 
 ## Features
 
-- Predict salary from years of experience
-- Trained using Scikit-learn
-- Interactive Streamlit web application
-- FastAPI backend also included
+- Predict employee satisfaction level
+- Automatic preprocessing using Scikit-learn Pipeline
+- One-Hot Encoding for categorical features
+- Interactive Streamlit application
+- FastAPI backend included
 
 ## Technologies
 
 - Python
 - Pandas
 - Scikit-learn
-- Joblib
 - Streamlit
+- Joblib
 - FastAPI
 
-## Project Structure
+## Input Features
 
-```
-salary-prediction/
-│
-├── data/
-├── model/
-├── streamlit/
-├── main.py
-├── train.py
-└── requirements.txt
-```
-
-## Dataset
-
-The dataset contains:
-
-- Years of Experience
-- Salary
+- Last Evaluation
+- Number of Projects
+- Average Monthly Hours
+- Years at Company
+- Work Accident
+- Promotion in Last 5 Years
+- Department
+- Salary Level
 
 ## Model
 
-- Algorithm: Simple Linear Regression
+Algorithm:
 
-## Run Locally
+- Decision Tree Regression
 
-Install dependencies
+## Pipeline
+
+The trained pipeline automatically performs:
+
+- One-Hot Encoding
+- Feature Transformation
+- Decision Tree Prediction
+
+## Run
 
 ```bash
 pip install -r requirements.txt
 ```
-
-Run Streamlit
 
 ```bash
 streamlit run app.py
